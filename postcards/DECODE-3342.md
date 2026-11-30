@@ -47,5 +47,3 @@ maradok
 Tisztelettel
 Sz. Á. (Szerető Árpád)
 ```
-
-> No separately identified program output was supplied in the source file.
