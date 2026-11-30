@@ -3,7 +3,7 @@
 My transcriptions and decipherments of **45 Hungarian postcards** from the Szomolya series, mainly dating to 1915–1916. Nearly all of the correspondence is from Árpád to Margitka.
 
 **Originals:** 
-- [DECODE — 45 records matching “Mezőkövesd”](https://de-crypt.org/decrypt-web/RecordsList?cmd=search&search=Mez%C5%91k%C3%B6vesd&searchtype=) 
+- [DECODE](https://de-crypt.org/decrypt-web/RecordsList?cmd=search&search=Mez%C5%91k%C3%B6vesd&searchtype=) 
 - [Crypto Postcards](https://www.cryptopostcards.com/#series=szomolya) (Tobias Schrödel, owner of the postcards; “Szomolya” series).
 
 ## Cipher and recovered alphabet
