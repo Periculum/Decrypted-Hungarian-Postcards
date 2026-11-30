@@ -52,7 +52,7 @@ AZTIRJAHÓGYIRTNEKTEKEGY
 [...]
 ```
 
-Translation: “My dear Margitka! I am writing to let you know that I have just received a postcard from Róza. In it, she writes that she sent you a letter …” [the complete transcription, decipherment and English and German translations are archived here](postcards/DECODE-3333.md).
+Translation: “My dear Margitka! I am writing to let you know that I have just received a postcard from Róza. In it, she writes that she sent you a letter …” [the complete transcription and decipherment are archived here](postcards/DECODE-3333.md).
 
 ## Article and citation
 
