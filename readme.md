@@ -30,7 +30,7 @@ The postcards use a monoalphabetic substitution cipher: Hungarian letters are re
 | `:1` | Ü | `8.` | TY |
 | `9.` | ZS | | |
 
-## Example — Szomolya 22 / DECODE 3333
+## Example -- Szomolya 22 / DECODE 3333
 
 **Ciphertext (first four lines):**
 
