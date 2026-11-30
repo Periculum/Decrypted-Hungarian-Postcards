@@ -18,5 +18,3 @@ sok csókkal maradok
 szerető sógorfivére
 Árpád
 ```
-
-> No separately identified program output was supplied in the source file.
