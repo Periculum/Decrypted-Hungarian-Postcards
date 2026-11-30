@@ -31,4 +31,30 @@ Számtalanszor csókollak
 maradtam
 ```
 
-> No separately identified program output was supplied in the source file.
+## Program output (Hungarian decipherment)
+
+```text
+KEDVESMARGITKÁM!
+Alegtisztábbszivbőlüdr
+vözöllekmindnyájatokat
+KEDRESMARGITKÁMMÁD
+UGYLÁTSZIKHÓGYHIÁBAKÉR
+LEKHÓGYIRJÁLMÁRNEMIRSZ
+NÓÉNIRÓKMIGÉLEKHIK
+EKTUGYSEMSÓKÁIGBIRÓM
+ELVISELNI)
+
+FéldazIstent,szeresdadalt,
+Nőveljvirágokat!
+Istenemel,dalvigasztal,
+Virágillatotad!
+
+Hiába,hiába
+Nemtudlakfeledni...
+Csaktegedetfoglak
+Örökkékeresni,
+IgazánSZÁRETNI!Sz.Á.
+
+Számtalanszorcsókollak
+maradtam
+```
