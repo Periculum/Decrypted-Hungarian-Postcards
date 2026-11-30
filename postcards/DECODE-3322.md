@@ -1,0 +1,58 @@
+# DECODE 3322
+
+- **DECODE:** [record 3322](https://de-crypt.org/decrypt-web/RecordsView/3322)
+- **Crypto Postcards:** [Szomolya 38 / CPC 260](https://cryptopostcards.com/karte.html?nr=260)
+
+## Transcription
+
+```text
+2.31:7, 81.3,4,18,71·8! 
+2.3,8,1:7,18,5,1:7 504. 7.1:3,1:6,2,2.7,1:6,5,1:2.3,
+8,1:8 807,8, 91:314,18,8,3.1.4.07 1.9, 1·5,5,0
+81·7,06, 3.1·3,08 1. 3.06,1.8,08, 1.3.06,1.8, 82.4,
+7,07 1·60,6, 8,1:5 1·8,3,1·2.3,1:7 13,6,1 33,1·4,1.
+81.3,4,18,71·8 18,8,5,1·8,07
+7,13,0 1.7,7.06.071.8,1.816,8,
+3.1·5,6,1.7 1:5,1.9,0,3.2.17
+8,0,5, 2.7, 807,8,2.6, 17,17.0
+6.033.1.4,06,305,07 1.9,1:5,
+3.1·5,1·7,3,1.8 1:3,8,82.4,51
+81·7,8,5,1·8,17,1.9,1:8 1,1:3,82.4,
+1.9, 17,70,6,6.1:8,2,1.5,1.7.1:82.1,1:
+
+Ha ibolyát látok 5,1·6.71.
+Eszembe 6·18,7. 2.6, 6,2.71:8
+05. 7.1:3,2.6. 3.1.4. 8,1: 2.91:6,
+2.7,05. 7.2.9 17, 2.31:7,1:8
+
+807,8, 91:314,7.1·8,1.5,1.6,7.03,
+0,5,1:5, 2.7, 2,0705, 5.·1
+181·303 (1·3,91·3)
+```
+
+## Program output (Hungarian decipherment)
+
+```text
+ÉDESMARGITKÁM!
+ÉRTESITLEKHÓGYSZERENCSÉSENLEÉR
+TEMMÓSTPEDIGITTVAGYÓKAZÁLLÓ
+MÁSÓNVÁRÓMAVÓNATÓTAVÓNATMÉG
+SÓKÁJÖNTEHÁTRÁÉREKIRNIDRÁGA
+MARGITKÁMITTLÁTÓK
+SIRÓASSZÓNYÓKATAMINT
+VÁLNAKELAZÖVÉIK
+TÖLÉSMÓSTÉNISISZÓ
+NYÓDVAGÓNDÓLÓKAZEL
+VÁLÁSRAMERTMÉGHI
+MÁSTLÁTISAZEMBERMÉG
+AZISKÖNNYETCSALASZEMÉBE
+
+HaibolyátlátokLÁNYKA
+EszembeJUTSZÉNNÉKEM
+ÓLYSZERÉNYVAGYTEÉPEN
+ÉSÓLYSZÉPISÉDESEM
+
+MÓSTPEDIGSZÁTALANSZÓR
+ÖLELÉSCSÓKÓLLYU
+IMÁDÓD(ÁRPÁD)
+```

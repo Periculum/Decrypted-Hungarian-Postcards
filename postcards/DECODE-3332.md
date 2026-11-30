@@ -1,0 +1,66 @@
+# DECODE 3332
+
+- **DECODE:** [record 3332](https://de-crypt.org/decrypt-web/RecordsView/3332)
+- **Crypto Postcards:** [Szomolya 27 / CPC 273](https://cryptopostcards.com/karte.html?nr=273)
+
+## Transcription
+
+```text
+2.31:7,81.3,4,18,71·8! 
+7.1:3,1:6,2,2.7,1:6,51.9,1.2.3,71:9,8,:16,76,1.4.06,7.2.9
+2.7,81:5,1:4,130,3.05,8,1:4.6,1:4,1:371:8,0,3,1:2.3,
+8,:16,751.9,1.1.71:3,8,1:714,
+31.6,05,1·9,8,·16,731:1.9,8,1·6,1·5,807,
+5,1:8,8,:16,72.7,2,1.7·14.81:6,8,:16,7
+6,2.81·6,1:4.81·7,·18,1·6,)1:3,3,0,5,
+807,8,8,0,1,1,1:8,6,1:813,07)7.1:3,3.·17.)
+
+Sehol nincs ol világon
+Ma 3,4,18,71·6,1.7 91·3,6a,
+Ad 61.8,07 1:4. 717,71·3,8.1·8,
+Hadd 13,08 19,8,3,1·6a
+
+U 33.1.3,5,013 7,1:3,1:4,2.1,1:6,
+Minö 51:5.1:8,1.37.6,1:71:m?
+U 8,05,7,06,1.7 6,1:51.4.6 1:6,4,1:m
+Vegy 1:5,7,0,6,1:7 2.31:7,1:8
+
+M 1,1:8,13.1:5,13,807,8,1.8,05,5,1.m,
+S 3,1·3 4,06,305,07 81.3,4,1871·8
+Üdvözletem 7.·15,30,86,1:71:d
+S azt 713.1·6,08 5,2.4.3.131·m!
+
+·133.0,9,5,1:8,8,1:57,072,0771.5,2.7,0,5,1:5,2.7,7,1:5,
+81.3,1.307 5:171:33.1:7,1:3 (1·3,91·3)
+```
+
+## Program output (Hungarian decipherment)
+
+```text
+ÉDESMARGITKÁM!
+SZERENCSÉSENHAZAÉRKEZTÜNKNAGYÓNSZÉP
+ÉSMELEGIDÖVÓLTEGYNEGEDKETÖREÉR
+TÜNKHAZAAKERTEKIG
+DANÓLÁZTUNKDEAZTÁNÁLMÓS
+LETTÜNKÉSCSAKUGYMENTÜNK
+NÉMÁNEGYMÁSUTÁN)ERRÖL
+MÓSTTÖBBETNEMIRÓK)SZERVUSZ)
+
+Seholnincsolvilágon
+MaRGITKÁNAKPÁRJa,
+AdJATÓKEGYKISKÁR[8.]ÁT
+HaddIRÓMIZTRÁJa
+
+UDVARLÓIDSEREGÉBEN
+MinöHELYETADSZNEKEm?
+UTÓLSÓNAKNEHAGYJENGEm
+VegyELSÖNEKÉDESEM
+
+MBETIVELIRMÓSTATÓLLAm,
+SRÁDGÓNDÓLÓKMARGIMKÁM
+ÜdvözletemSZULDÖMNEKEd
+SaztKIVÁNÓMLÉGYVIDÁm!
+
+UDVÖZLETTEHSÓKCSÓKKALÉSÖLELÉSSEL
+MARADÓKHÜKEDVESED(ÁRPÁD)
+```

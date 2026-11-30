@@ -1,0 +1,78 @@
+# DECODE 3318
+
+- **DECODE:** [record 3318](https://de-crypt.org/decrypt-web/RecordsView/3318)
+- **Crypto Postcards:** [Szomolya 32 / CPC 256](https://cryptopostcards.com/karte.html?nr=256)
+
+## Transcription
+
+```text
+2.31:7, 81.3,4,18,71·8!
+2.3,8,1:7,18,5,1:7 504. 7.1:3,1·6,2,2.7,1:6, 51.9,1.
+2.3,8,:16,7 42.5, 1:4.3,1: 6,1.4.06,7,0 8,2.8, 3.05,8,81:4,
+6,1.4. 1,03,·15, 1·7, 30,3,4,0,8,8, 3.15,5,1·85,08,8, 31:6,1:8
+1:7,1:8, 7.1:3,1:6,2,1: 504. 1. 5,1·891·8, 1:5,509,8,1.8
+82.4, 15.1:6, 51.7.6,1·8, 6,1:8 3.1:8,8,1:8 816,8,
+807,8, 1.6,2.5,7:15, 7,1:504.7,1:8,·138,·16,7
+3.05,6,1. 60,6,6,1 14.17, 2,1.7 ·14.1,·17307,
+8,·16,7 1:3,3,0,5, 807,8 8,0,1,1,1:8, 6,1:8 13,07
+81.63 51.41:5,81:4.1:7 1:5, 806,308 504.
+504. 2.3,8,:16,7 5,1: 5,1:4,1.5,1:1,1, 404,7. 3,1.6
+8,1.71.21.4,6,1
+
+Nem kérdi senki, hogy a réten
+Virág miért terem?
+Ne 72.3,3 5,1·6.71. hogy 7.13.1:81,1:6,
+Miért nyil a 7.1:3,1:5,1:8
+
+1. 6,1.9 7,·14,1·3,1. 7,:18, 1. 3,2.8,3,1:
+S 41.71.7.8, ott 2.5,1:8,1:8,
+Reám sütött 7.1:81:3 7,·14,1·3,1.
+1.9,08,1. 7.1:3,1:8,5,1:7
+
+7.1·88,1.5,1.6,7.03, 0,5,1:5, 2,0705,
+2.7, :133.0,9,0,5, 5:17,2.4,1:7
+71:33.1:7,1:3 (1·3,91·3)
+
+2.6, 41:52.3, 81.306,6,1·8
+7.2.9 5,15,1085,1·6.08
+8,1: 3.1.4. 1. 3.15,1·4,08
+8,1: 3.1.4. 1. 1,1·5,3.1·6.08
+:133.0,8 1,05,304,7,1·4,08
+```
+
+## Program output (Hungarian decipherment)
+
+```text
+ÉDESMARGITKÁM!
+ÉRTESITLEKHÓGYSZERÁNCSÉSENHAZA
+ÉRTÜNKFÉLEGYRENAGYÓNSÓTÉTVÓLTMEG
+NAGYBÓRULÁSDÖRGÖTTVILLÁMLÓTTDENEM
+ESETSZERENCSEHÓGYALÁMPÁTELHÓZTAM
+MÉGILYENHASZNÁTNEMVETTEMMINT
+MÓSTANÉLKÜLSEHÓGYSETUDTUNK
+VÓLNAJÖNNIIGYISCSAKUGYBUKDÓS
+TUNKERRÖLMÓSMTÖBBETNEMIRÓK
+MAJDHAFELMEGYEKELMÓNDÓMHÓGY
+HÓGYÉRTÜNKLELEGALEBBFÓGSZRAJ
+TAKACAGNI
+
+Nemkérdisenki,hogyaréten
+Virágmiértterem?
+NeKÉRDLÁNYKAhogySZIVEMBEN
+MiértnyilaSZERELEM
+
+ANAPSUGÁRASÜTARÉTRE
+SFAKASZTottÉLETET
+ReámsütöttSZEMEDSUGÁRA
+AZÓTASZERETLEK
+
+SZÁMTALANSZÓRÖLELCSÓKÓL
+ÉSÜDVÖZÖLHÜSÉGEK
+KEDVESED(ÁRPÁD)
+
+ÉNFEHÉRMADÓNNÁM
+SZÉPLILIÓMLÁNYÓM
+TEVAGYAVILÁGÓM
+TEVAGYABÁLVÁNYÓM
+ÜDVÖMBÓLDÓGSÁGÓM
+```

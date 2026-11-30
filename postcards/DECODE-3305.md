@@ -1,0 +1,58 @@
+# DECODE 3305
+
+- **DECODE:** [record 3305](https://de-crypt.org/decrypt-web/RecordsView/3305)
+- **Crypto Postcards:** [Szomolya 30 / CPC 242](https://cryptopostcards.com/karte.html?nr=242)
+
+## Transcription
+
+```text
+2.31:7, 81.3,4,18,71·8!
+713.1·6,08 1 5,1:4,1,05,30
+4,1.1,1, 5.17,3.2.8,1 :16,1:91:71:8,
+6,1:71:3 1 5,1:4,8,17.8,1·1,1,
+7.13.1,0,5, 1.9, 14,1.9, 504. 1:9,
+6,1:8 3.1.5,1.81 1,05,304,5·17,3.2.8,
+6,0 31: 81.63 1.3 82.4, 1.9 17,8,1:6,
+601,1,1.8,17,
+
+Te 8,1:7,8,8,2. 3.1·5,8, 8,:16,32.3,3,1:4,1:
+Te l1·6.6.1· 5,1:8,8, 3.13,1·g
+U 8,1·6,1.3 3.1·4.17 2,1.7 7.13.1:8
+Be 2,:15, 7.1:3,1:8, 181·3
+
+A 7.1:3,1:5,1:8 7.1·3,6.1·6, 7:15,30,8
+Te 509,9,1·3 1. 5,1:5,71:m
+Fogadd 5,1·6.71·m, 7.1:3,1:5,1:881:b
+S 7:15,3 51:5.1:8,8,1: 5,1:5,71:d
+
+7,03,1.1 81.8,9,1·3,3,1. :133.0,9,0,5,
+2.7, 7,077.03, 2,0705, 5:1 71:3
+3.1:7,1:3 (1·3,91·3)
+```
+
+## Program output (Hungarian decipherment)
+
+```text
+ÉDESMARGITKÁM!
+KIVÁNÓMILEGBÓLDÓ
+GABBLYISVÉTEINEPEKET
+NEKEDILEGTISZTÁBB
+SZIVBÖLAZIGAZHÓGYEZ
+NEMVALAMIBÓLDÓGHUSVÉT
+NÓDEMAJDADMÉGAPISTEN
+JÓBBATIS
+
+TeTESTTÉVÁLTTÜNDÉRREGE
+TelÁNYNYÁLETTVIRÁg
+UTÁNADVÁGYIKCSAKSZIVEM
+BeCSÜLSZERETIMÁD
+
+ASZERELEMSZÁRNYÁNKÜLDÖM
+TeHÓZZÁDALELKEm
+FogaddLÁNYKÁm,SZERELEMMEb
+SKÜLDHELYETTELELKEd
+
+SÓRAIMATZÁRRAÜDVÖZÖL
+ÉSSÓKSZÓRCSÓKÓLHÜKED
+VESED(ÁRPÁD)
+```

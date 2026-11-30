@@ -1,0 +1,58 @@
+# DECODE 3306
+
+- **DECODE:** [record 3306](https://de-crypt.org/decrypt-web/RecordsView/3306)
+- **Crypto Postcards:** [Szomolya 24 / CPC 243](https://cryptopostcards.com/karte.html?nr=243)
+
+## Transcription
+
+```text
+2.31:7, 81.3,4,18,71·8!
+807,8, 7:15,0,6,0,7, 13,6,1 3.1.5,08
+6,16,2, 2,1.7 1.6,6.1504. 7.081,1.8,06,
+41:5,81:4.1:7 2.7, 1.7703,81.63
+71:8,1:2,72.6, 7,071.8,1,1:7.2.5,4,1:8,:16,7
+1.3314, 17,13,07 1:4.717,3.1:3,7,1:8,
+
+I.
+M1703, 1:9,8, 1. 5,1.908,
+H13,8,1:5,1:6, 81:4,5,1·8,8,1.8m
+Go6,305,1.8,1,1. 2.31:7,
+M16,61·3,8,6,1:71:3 7.1·6,8,1.m.
+II.
+Gon305,8,1.8  81.63 0,3,:15,z
+Ha 1·8,1.361·7 6,1:71:3
+S 3.2.4,8,1:5,1:6, 1,05,304,7,1·4,
+Fogta el 7.13.1:81:t.
+
+:133.0,9,0,5,3.1: 0,5,1:5,2.7,7,1:5,
+2.7, 7,07 2,0771.5, 81.3,1.307
+7.1:3,1:8,0, 71:33.1:7,1:3 2.7,
+5.1 181·303(1·3,91·3)
+```
+
+## Program output (Hungarian decipherment)
+
+```text
+ÉDESMARGITKÁM!
+MÓSTKÜLÖNÖSIRNIVALÓM
+NINCSCSAKANNYIHÓGYSZÓMBATÓN
+FELMEGYEKÉSAKKÓRMAJD
+KETECSKÉNSÓKATBESZÉLGETÜNK
+ADDIGISIRÓKEGYKISVERSET
+
+I.
+MIKÓREZTALAPÓT
+HIRTELENMEGLÁTTAMm
+GoNDÓLATBAÉDES
+MINJÁRTNEKEDSZÁNTAm.
+II.
+GonDÓLTAMMAJDÖRÜLz
+HaÁTADJÁKNEKED
+SVÉGTELENBÓLDÓGSÁG
+FogtaelSZIVEMEt.
+
+ÜDVÖZÖLVEÖLELÉSSEL
+ÉSSÓKCSÓKKALMARADÓK
+SZERETÖKEDVESEDÉS
+LYIIMÁDÓD(ÁRPÁD)
+```

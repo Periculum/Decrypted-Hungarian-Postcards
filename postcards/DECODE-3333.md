@@ -1,0 +1,58 @@
+# DECODE 3333
+
+- **DECODE:** [record 3333](https://de-crypt.org/decrypt-web/RecordsView/3333)
+- **Crypto Postcards:** [Szomolya 22 / CPC 274](https://cryptopostcards.com/karte.html?nr=274)
+
+## Transcription
+
+```text
+2.31:7,81.3,4,18,71·8!
+2.3,8,1:7,18,1:5,1:7 504. 3,09,1·8,05,
+807,8,71.98,1.8 1:4.5,1.908, 81:5.1,1:6,
+1.9,8,13,61. 504. 13,8,6,1:78,1:7 1:4.
+5,1:3.1:5,1:8,81·3,51·3,08 51:8,1:
+2.7, 3.1·5,1.7.8, 82.4, 6,1:8 71.908,3,1·
+6,1:88,·1361.81071.51:51:8,
+
+807,8, 91:314, 2.3,8,1:7,18,5,1:7
+2.31:7,1:8 504. 51.2, 1.7 5,1:51:8
+816,31:6,1,19,06.1.5, 41:5, 81:4.1:7
+807,8,8,0,1,1,1:8,6,1:813,0781.63
+7.031.5,8,0,1,1,1:8,81·3,·14.17,
+3,2.4,1:6,6,1:81,1:7.2.5,4,1:8,8,:16,7
+7,03,1.181.8,1,1:9,1·3,3.1.1.314,
+17,81.3,1.307.133.0,9,0,5,3.1:2.7,
+7.1·88,1.5,1.6,7.03,2,0705,3.1.
+5:17,2.4,1:7,71:33.1:7,1:32.7,
+181·303 1.7,13,14, (1·3,91·3)
+
+sokszor csókolom ángyikát is
+es a kis Mariskát is
+```
+
+## Program output (Hungarian decipherment)
+
+```text
+ÉDESMARGITKÁM!
+ÉRTESITELEKHÓGYRÓZÁTÓL
+MÓSTKAPTAMEGYLAPÓTMELYBEN
+AZTIRJAHÓGYIRTNEKTEKEGY
+LEVELETMÁRHÁRÓMHETE
+ÉSVÁLASZTMÉGNEMKAPÓTRÁ
+NEMTUDJAMIÓKAHEHET
+
+MÓSTPEDIGÉRTESITLEK
+ÉDESEMHÓGYHACSAKLEHEM
+MINDENBIZÓNYALFELMEGYEK
+MÓSTTÖBBETNEMIRÓKMAJD
+SZÓDALTÖBBETMÁRUGYIS
+RÉGENNEMBESZÉLGETTÜNK
+SÓRAIMATBEZÁRVAADIG
+ISMARADÓSZIDVÖZÖLVEÉS
+SZÁMTALANSZÓRCSÓKÓLVA
+HÜSÉGESKEDVESEDÉS
+IMÁDÓDASIRIG(ÁRPÁD)
+
+sokszorcsókolomángyikátis
+esakisMariskátis
+```

@@ -1,0 +1,58 @@
+# DECODE 3334
+
+- **DECODE:** [record 3334](https://de-crypt.org/decrypt-web/RecordsView/3334)
+- **Crypto Postcards:** [Szomolya 16 / CPC 275](https://cryptopostcards.com/karte.html?nr=275)
+
+## Transcription
+
+```text
+2.31:7,81.3,4,18,71·8!
+1,02,1·7,81:4,504.16.1:6,3,18,
+71·6,13,0731:807,8,1.9,1.6.1.
+4,13.17.06.076,1:8419,1:8,17
+71601,1,1.6,6,1:88,1:51:8,:16,7
+3,05,5,1.504.1.509,1.91·3,73,1·6
+21·3,509,?05.1.6,6,1:51:9,1:6,5,1:
+51:8,509,9,1·6·18,6,11.818,
+71:3.1:7,1.6.·171·3131:1.308,
+715,1:6,2703,06,1·8,81·3,6,16,2,
+1,1:5,0,5,1:81:3,8,6.05,2703,06,1.
+71:5,5,1:8,1.2190,3,1:1.9,8,1·6,
+1.9,1:4.703,06,1·1,05,1.9,1.307,1·
+4,081.8,419,1:8,8,1:882.4,807,8,
+17,8,1.3,8,09,071:4.91·3,73,1.621·?3,
+3,1.5, (1·3,91·3)
+
+Saját kis versembe zárni
+Szeretném én 81.4,1.81.8,
+Hogy, mikor ajkad elszavalja
+81:4,2,0705,61.8 1.671.31.8,
+7,077.03,:133.0,9,0,5,3.1:2.7,2,0705,3.1. 81.3,1.307 7.1:3,1:8,0,71:33.1:7.1:31.713,14,
+```
+
+## Program output (Hungarian decipherment)
+
+```text
+ÉDESMARGITKÁM!
+BÓCSÁSMEGHÓGYINYENRIT
+KÁNIRÓKDEMÓSTAZANYA
+GIVISZÓNYÓKNEMFIZETIK
+KIJÓBBANNEMTEHETÜNK
+RÓLLAHÓGYAHÓZAPÁRKRÁJ
+CÁRHÓZ?ÓLYANNEHEZENLE
+HETHÓZZÁJUTNIAMIT
+KEVESANYUKÁDIDEADÓT
+KILENCKÓRÓNÁTMÁRNINCS
+BELÖLEMERTNYÓLCKÓRÓNA
+KELLETACIPÖREAZTÁN
+AZEGYKÓRÓNÁBÓLAZADÓSÁ
+GÓMATFIZETTEMMÉGMÓST
+ISTARTÓZÓKEGYPÁRKRAJCÁ?R
+RAL(ÁRPÁD)
+
+Sajátkisversembezárni
+SzeretnéménMAGAMAT
+Hogy,mikorajkadelszavalja
+MEGCSÓKÓLJAMAJKADAT
+SÓKSZÓRÜDVÖZÖLVEÉSCSÓKÓLVAMARADÓKSZERETÖKEDVESZEDAKIRIG
+```
